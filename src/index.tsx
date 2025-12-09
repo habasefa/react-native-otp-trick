@@ -26,7 +26,7 @@ const SendDirectSms = async (mobileNumber: string, bodySMS: string): Promise<str
         const granted = await PermissionsAndroid.request(PermissionsAndroid.PERMISSIONS.SEND_SMS);
         if (granted === PermissionsAndroid.RESULTS.GRANTED) {
           SendSms.sendDirectSms(mobileNumber, bodySMS);
-          resolve('SMS sent'); // Resolve the promise if SMS sent successfully
+          resolve('sent'); // Resolve the promise if SMS sent successfully
         } else {
           reject('SMS permission denied'); // Reject the promise if permission is denied
         }
